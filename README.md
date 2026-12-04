@@ -60,7 +60,7 @@ Built as a **$0-budget, single-file** open-source tool with Bring-Your-Own-Key (
 
 
 Here is your cleaned-up **`README.md`** with **Download / Clone instructions** added, your screenshots kept intact, the missing closing ```` ``` ```` under Architecture fixed (so the rest of the page renders properly), `gemini-8.5-flash` fixed to `gemini-2.5-flash`, and `benchmarkrun.py` included:
-
+---
 ---
 
 ## 🛠️ Engineering & $0 Budget Design Choices
