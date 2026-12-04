@@ -13,8 +13,8 @@ Built as a **$0-budget, single-file** open-source tool with Bring-Your-Own-Key (
 > *Tip: Record a 20-second screen capture (Loom / OBS / ScreenToGif) of running `FitTwin AI` and switching through the Autopsy & Analysts tabs, then drop it here:*
 > `![Pre-Mortem Machine Demo](assets/demo.gif)`
 
-<img width="1916" height="1198" alt="Screenshot 2026-12-04 101028" src="https://github.com/user-attachments/assets/a37da365-d88e-4fb1-bd45-0ec2936863df" />
-<img width="1898" height="1086" alt="Screenshot 2026-12-04 102421" src="https://github.com/user-attachments/assets/ac611621-7c05-49ac-b8cb-68092bcebe29" />
+<img width="191" height="119" alt="Screenshot 2026-12-04 101028" src="https://github.com/user-attachments/assets/a37da365-d88e-4fb1-bd45-0ec2936863df" />
+<img width="189" height="108" alt="Screenshot 2026-12-04 102421" src="https://github.com/user-attachments/assets/ac611621-7c05-49ac-b8cb-68092bcebe29" />
 ---
 
 ## 🧠 Architecture
