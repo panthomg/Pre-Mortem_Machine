@@ -15,6 +15,12 @@ Built as a **$0-budget, single-file** open-source tool with Bring-Your-Own-Key (
 
 <img width="191" height="119" alt="Screenshot 2026-12-04 101028" src="https://github.com/user-attachments/assets/a37da365-d88e-4fb1-bd45-0ec2936863df" />
 <img width="189" height="108" alt="Screenshot 2026-12-04 102421" src="https://github.com/user-attachments/assets/ac611621-7c05-49ac-b8cb-68092bcebe29" />
+<img width="191" height="119" alt="Screenshot 2026-12-04 102513" src="https://github.com/user-attachments/assets/0413b7a7-e14a-4721-862c-6df0af7c22f5" />
+<img width="191" height="119" alt="Screenshot 2026-12-04 102459" src="https://github.com/user-attachments/assets/34f1a867-ed6c-43c1-a9da-da9b3e79a664" />
+<img width="191" height="119" alt="Screenshot 2026-12-04 102448" src="https://github.com/user-attachments/assets/fd032b4e-ff47-49b5-baab-c4612ce1eeee" />
+<img width="191" height="119" alt="Screenshot 2026-12-04 102441" src="https://github.com/user-attachments/assets/e094f9de-4606-4ebd-98d0-bc37fe0df2f0" />
+
+
 ---
 
 ## 🧠 Architecture
