@@ -1,6 +1,3 @@
-Here is a portfolio-ready **`README.md`** tailored specifically to your single-file **`spotlight.py`** build:
-
-```markdown
 # 🪦 Pre-Mortem Machine
 
 **Stress-test startup, product, and engineering plans *before* writing a line of code.**
@@ -54,9 +51,6 @@ Built as a **$0-budget, single-file** open-source tool with Bring-Your-Own-Key (
                        │ Autopsy from the Future  │
                        │ (Timeline & Post-Mortem) │
                        └──────────────────────────┘
-```
-
----
 
 ## 🛠️ Engineering & $0 Budget Design Choices
 
