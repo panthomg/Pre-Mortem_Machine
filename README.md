@@ -91,10 +91,10 @@ cd Pre-Mortem_Machine
 **Option C — Single-file quick download (macOS / Linux / Windows PowerShell):**
 ```bash
 # macOS / Linux
-curl -O https://raw.githubusercontent.com/panthomg/Pre-Mortem_Machine/main/spotlight.py
+curl -O https://raw.githubusercontent.com/panthomg/Pre-Mortem_Machine/main/build.py
 
 # Windows PowerShell
-Invoke-WebRequest -Uri https://raw.githubusercontent.com/panthomg/Pre-Mortem_Machine/main/spotlight.py -OutFile spotlight.py
+Invoke-WebRequest -Uri https://raw.githubusercontent.com/panthomg/Pre-Mortem_Machine/main/build.py -OutFile build.py
 ```
 
 ### 2. Install Dependencies (Python 3.10+)
@@ -105,9 +105,9 @@ pip install pydantic httpx streamlit ddgs
 
 ### 3. Launch the Web UI (BYOK)
 ```bash
-streamlit run spotlight.py
+streamlit run build.py
 ```
-*(Or run `python spotlight.py` with no flags—it automatically launches the Streamlit UI in your browser.)*
+*(Or run `python build.py` with no flags—it automatically launches the Streamlit UI in your browser.)*
 
 ### 4. Run via CLI
 ```bash
